@@ -2,7 +2,7 @@
 
 ## Introduction
 
-This short report summarizes training of a small MLP classifier on the Iris dataset. The project includes reproducible data-prep (Wikipedia fetch with sklearn fallback), Dockerized training and inference, unit tests and reporting artifacts.
+This short report summarizes training of a small MLP classifier on the Iris dataset. The project includes reproducible data prep (Wikipedia fetch with sklearn fallback), Dockerized training and inference, unit tests and reporting artifacts.
 
 ## Data & Processing
 

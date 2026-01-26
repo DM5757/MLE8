@@ -4,10 +4,10 @@ This repository contains a small, reproducible MLE-style project that trains an 
 
 Key features
 
-- Committed data CSVs: `datafiles/training.csv`, `datafiles/inference.csv` (required by homework)
-- Docker training image that saves `artifacts/model.pt` (artifact is NOT committed)
-- Docker inference image that loads the artifact and writes `outputs/predictions.csv` (NOT committed)
-- Training produces `reports/metrics.json`, `reports/confusion_matrix.png`, and `reports/learning_curve.png` (committed)
+- Committed data CSVs: `datafiles/training.csv`, `datafiles/inference.csv`
+- Docker training image that saves `artifacts/model.pt`
+- Docker inference image that loads the artifact and writes `outputs/predictions.csv`
+- Training produces `reports/metrics.json`, `reports/confusion_matrix.png`, and `reports/learning_curve.png`
 - Unit tests including a fast end-to-end test that trains for 2 epochs and runs inference
 
 ## Repository structure
@@ -41,7 +41,7 @@ Key features
 
 - Docker Desktop (to build/run Docker images)
 - Git
-- Python 3.10+ (optional; only needed to run tests or regenerate data locally)
+- Python 3.10+ (only needed to run tests or regenerate data locally)
 
 ## Regenerate dataset (optional)
 
@@ -114,7 +114,7 @@ docker run --rm \
   iris-infer
 ```
 
-After inference you should see `outputs/predictions.csv` (DO NOT commit this file).
+After inference you should see `outputs/predictions.csv`.
 
 ## Troubleshooting
 
@@ -126,5 +126,3 @@ After inference you should see `outputs/predictions.csv` (DO NOT commit this fil
 
 - `datafiles/` is committed. `artifacts/` and `outputs/` are ignored in `.gitignore`.
 - Tests include a fast end-to-end test that trains for 2 epochs and runs inference.
-
-If you'd like, I can also add the optional GitHub Actions workflow to run tests on push.

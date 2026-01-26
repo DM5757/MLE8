@@ -1,15 +1,3 @@
-"""Run batch inference in Docker.
-
-Reads:
-- /app/datafiles/inference.csv
-- /app/artifacts/model.pt
-
-Writes:
-- /app/outputs/predictions.csv
-
-If the model artifact is missing, we raise a clear error.
-"""
-
 from __future__ import annotations
 
 import argparse

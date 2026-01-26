@@ -1,12 +1,12 @@
 """Download (or regenerate) the Iris dataset and split into training/inference CSVs.
 
 Primary source: Wikipedia table for the Iris flower dataset.
-We *try* to fetch from Wikipedia to satisfy the requirement.
+We try to fetch from Wikipedia to satisfy the requirement.
 If your environment has no internet access, you can:
   1) run with --use-sklearn-fallback (uses scikit-learn built-in dataset), OR
   2) just use the already committed CSV files in datafiles/.
 
-This script is intentionally written as a reproducible data-prep step.
+This script is intentionally written as a reproducible data prep step.
 """
 
 from __future__ import annotations
