@@ -1,0 +1,49 @@
+{
+  "dataset_sizes": {
+    "train": 76,
+    "val": 20,
+    "test": 24
+  },
+  "training_time_seconds": 0.5680882930755615,
+  "hyperparameters": {
+    "epochs": 50,
+    "lr": 0.001,
+    "batch_size": 16,
+    "seed": 42
+  },
+  "best_val_accuracy": 0.949999988079071,
+  "test_accuracy": 0.7916666865348816,
+  "per_class": {
+    "0": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 8.0
+    },
+    "1": {
+      "precision": 1.0,
+      "recall": 0.375,
+      "f1-score": 0.5454545454545454,
+      "support": 8.0
+    },
+    "2": {
+      "precision": 0.6153846153846154,
+      "recall": 1.0,
+      "f1-score": 0.7619047619047619,
+      "support": 8.0
+    },
+    "accuracy": 0.7916666666666666,
+    "macro avg": {
+      "precision": 0.8717948717948718,
+      "recall": 0.7916666666666666,
+      "f1-score": 0.7691197691197691,
+      "support": 24.0
+    },
+    "weighted avg": {
+      "precision": 0.8717948717948718,
+      "recall": 0.7916666666666666,
+      "f1-score": 0.7691197691197691,
+      "support": 24.0
+    }
+  }
+}
