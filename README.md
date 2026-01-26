@@ -126,3 +126,5 @@ After inference you should see `outputs/predictions.csv`.
 
 - `datafiles/` is committed. `artifacts/` and `outputs/` are ignored in `.gitignore`.
 - Tests include a fast end-to-end test that trains for 2 epochs and runs inference.
+
+Reviewer note: PR created for mentor feedback.
